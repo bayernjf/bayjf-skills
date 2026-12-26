@@ -19,6 +19,8 @@ skills/
 |---|---|
 | `mycodes-git-audit` | 核实 `/Users/jiangfeng/000mycodes` 下非测试仓库的 git 健康度、开放 PR 与 GitHub Actions，输出固定样式核查表 |
 
+本仓只放自建 skill；第三方 skill 不复制入库，来源与维护方式见 [`THIRD_PARTY_SKILLS.md`](./THIRD_PARTY_SKILLS.md)。
+
 ## 本机接入
 
 ```bash
